@@ -1,0 +1,275 @@
+.remo-auth-page {
+    min-height: 100vh;
+    width: 100%;
+    padding: 90px 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: #f7f8fc;
+    font-family: "DM Sans", sans-serif;
+    box-sizing: border-box;
+}
+
+.remo-auth-background {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 15% 15%, rgba(82, 101, 219, 0.13), transparent 32%),
+        radial-gradient(circle at 90% 85%, rgba(82, 101, 219, 0.10), transparent 30%);
+}
+
+.remo-auth-back {
+    position: absolute;
+    top: 28px;
+    left: 5%;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border: 0;
+    background: transparent;
+    color: #53617a;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.remo-auth-back:hover {
+    color: #5265db;
+}
+
+.remo-auth-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e9edf5;
+    border-radius: 22px;
+    box-shadow: 0 24px 70px rgba(30, 45, 90, 0.09);
+    box-sizing: border-box;
+}
+
+.remo-auth-logo {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    border-radius: 17px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #687bed, #4658cc);
+    box-shadow: 0 8px 20px rgba(82, 101, 219, 0.25);
+}
+
+.remo-auth-eyebrow {
+    display: block;
+    color: #5265db;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.remo-auth-card h1 {
+    margin: 12px 0 9px;
+    color: #19243b;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    text-align: center;
+}
+
+.remo-auth-description {
+    max-width: 330px;
+    margin: 0 auto 30px;
+    color: #8490a3;
+    font-size: 13px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.remo-auth-field {
+    margin-bottom: 19px;
+}
+
+.remo-auth-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #29354b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.remo-auth-input {
+    min-height: 49px;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    border: 1px solid #e4e8f0;
+    border-radius: 10px;
+    background: #fbfcfe;
+    color: #8a96a9;
+    transition: 0.2s ease;
+}
+
+.remo-auth-input:focus-within {
+    border-color: #687bed;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(82, 101, 219, 0.09);
+}
+
+.remo-auth-input input {
+    width: 100%;
+    min-width: 0;
+    height: 47px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #19243b;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.remo-auth-input input::placeholder {
+    color: #aab2c0;
+}
+
+.remo-auth-eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border: 0;
+    background: transparent;
+    color: #8490a3;
+    cursor: pointer;
+}
+
+.remo-auth-forgot {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -7px;
+    margin-bottom: 20px;
+}
+
+.remo-auth-forgot button,
+.remo-auth-switch button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #5265db;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.remo-auth-forgot button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.remo-auth-error,
+.remo-auth-success {
+    margin-bottom: 17px;
+    padding: 11px 13px;
+    border-radius: 9px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.remo-auth-error {
+    border: 1px solid #f5d1d1;
+    background: #fff4f4;
+    color: #bd3939;
+}
+
+.remo-auth-success {
+    border: 1px solid #c9ead8;
+    background: #f0fbf4;
+    color: #247a49;
+}
+
+.remo-auth-submit {
+    width: 100%;
+    min-height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6376e8, #4658cc);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(82, 101, 219, 0.2);
+    transition: 0.2s ease;
+}
+
+.remo-auth-submit:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 22px rgba(82, 101, 219, 0.27);
+}
+
+.remo-auth-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.remo-auth-switch {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 24px;
+    color: #8490a3;
+    font-size: 12px;
+}
+
+.remo-auth-footer {
+    margin-top: 29px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f5;
+    color: #a0a8b7;
+    font-size: 10px;
+    text-align: center;
+}
+
+@media (max-width: 520px) {
+    .remo-auth-page {
+        padding: 85px 16px 25px;
+    }
+
+    .remo-auth-back {
+        top: 23px;
+        left: 20px;
+    }
+
+    .remo-auth-card {
+        padding: 30px 22px;
+        border-radius: 17px;
+    }
+
+    .remo-auth-card h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 360px) {
+    .remo-auth-card {
+        padding: 26px 17px;
+    }
+
+    .remo-auth-card h1 {
+        font-size: 23px;
+    }
+}
