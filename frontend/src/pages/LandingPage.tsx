@@ -29,6 +29,30 @@ function LandingPage({ onNavigate }: LandingPageProps) {
     onNavigate(page);
   };
 
+  const navbarLogoStyle: React.CSSProperties = {
+    display: "block",
+    height: "42px",
+    width: "auto",
+    maxWidth: "220px",
+    objectFit: "contain",
+    objectPosition: "left center",
+    flexShrink: 0,
+    opacity: 1,
+    visibility: "visible",
+  };
+
+  const footerLogoStyle: React.CSSProperties = {
+    display: "block",
+    height: "36px",
+    width: "auto",
+    maxWidth: "200px",
+    objectFit: "contain",
+    objectPosition: "left center",
+    flexShrink: 0,
+    opacity: 1,
+    visibility: "visible",
+  };
+
   const features = [
     {
       icon: FileText,
@@ -98,13 +122,16 @@ function LandingPage({ onNavigate }: LandingPageProps) {
           <button
             className="landing-brand"
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+            aria-label="REMO home"
           >
-            <span className="landing-brand-icon">
-              <FileText size={23} />
-            </span>
-            <span>
-              REMO<span className="brand-dot">.</span>
-            </span>
+            <img
+              src="/remo-logo.png"
+              alt="REMO - Report Editor & Management Online"
+              className="remo-brand-image"
+              style={navbarLogoStyle}
+              loading="eager"
+              draggable={false}
+            />
           </button>
 
           <nav className={`landing-nav-links ${menuOpen ? "open" : ""}`}>
@@ -128,6 +155,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
               >
                 Sign In
               </button>
+
               <button
                 className="landing-primary-button"
                 onClick={() => navigate("Create Account")}
@@ -144,6 +172,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
             >
               Sign In
             </button>
+
             <button
               className="landing-primary-button"
               onClick={() => navigate("Create Account")}
@@ -170,7 +199,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
           <div className="landing-container landing-hero-grid">
             <div className="landing-hero-content">
               <div className="landing-hero-label">
-                <Sparkles size={15} />A SMARTER WAY TO CREATE ACADEMIC REPORTS
+                <Sparkles size={15} /> A SMARTER WAY TO CREATE ACADEMIC REPORTS
               </div>
 
               <h1>
@@ -223,7 +252,9 @@ function LandingPage({ onNavigate }: LandingPageProps) {
                     <span></span>
                     <span></span>
                   </div>
+
                   <span>REMO Report Editor</span>
+
                   <div className="preview-window-status">
                     <span></span> Preview
                   </div>
@@ -265,6 +296,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
                     <span className="preview-floating-icon purple">
                       <Sparkles size={17} />
                     </span>
+
                     <div>
                       <strong>Structured Report</strong>
                       <small>Academic format</small>
@@ -275,6 +307,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
                     <span className="preview-floating-icon green">
                       <CheckCircle2 size={18} />
                     </span>
+
                     <div>
                       <strong>Ready to Edit</strong>
                       <small>Your content, your control</small>
@@ -296,6 +329,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
               <span className="intro-small-label">BUILT FOR STUDENTS</span>
               <h2>Less formatting. More focus on your project.</h2>
             </div>
+
             <div className="landing-intro-points">
               <span>
                 <ShieldCheck size={18} /> Structured format
@@ -403,6 +437,7 @@ function LandingPage({ onNavigate }: LandingPageProps) {
               <div className="landing-about-decoration">
                 <div className="about-decoration-circle circle-one"></div>
                 <div className="about-decoration-circle circle-two"></div>
+
                 <div className="about-decoration-icon">
                   <FileText size={64} />
                   <Sparkles size={25} />
@@ -436,12 +471,14 @@ function LandingPage({ onNavigate }: LandingPageProps) {
           <div className="landing-footer-main">
             <div className="landing-footer-brand">
               <div className="landing-brand">
-                <span className="landing-brand-icon">
-                  <FileText size={22} />
-                </span>
-                <span>
-                  REMO<span className="brand-dot">.</span>
-                </span>
+                <img
+                  src="/remo-logo.png"
+                  alt="REMO - Report Editor & Management Online"
+                  className="remo-brand-image"
+                  style={footerLogoStyle}
+                  loading="eager"
+                  draggable={false}
+                />
               </div>
 
               <p>

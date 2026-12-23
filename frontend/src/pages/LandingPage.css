@@ -984,7 +984,6 @@ html {
         gap: 20px;
     }
 
-    /* Hero becomes vertical */
     .landing-hero {
         padding: 75px 0;
     }
@@ -1024,7 +1023,6 @@ html {
         min-height: 355px;
     }
 
-    /* Feature and step cards: 2 columns */
     .landing-features-grid,
     .landing-steps-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1278,7 +1276,6 @@ html {
         font-size: 10px;
     }
 
-    /* Report preview */
     .landing-hero-visual {
         width: 100%;
         max-width: 460px;
@@ -1346,7 +1343,6 @@ html {
         left: -8px;
     }
 
-    /* Intro */
     .landing-intro-strip {
         padding: 25px 0;
     }
@@ -1364,7 +1360,6 @@ html {
         font-size: 11px;
     }
 
-    /* Features and steps */
     .landing-section,
     .landing-how-section {
         padding: 60px 0;
@@ -1402,7 +1397,6 @@ html {
         margin-bottom: 19px;
     }
 
-    /* About */
     .landing-about-section {
         padding: 55px 0;
     }
@@ -1439,7 +1433,6 @@ html {
         height: 125px;
     }
 
-    /* Final CTA */
     .landing-final-cta {
         padding: 55px 0;
     }
@@ -1454,7 +1447,6 @@ html {
         line-height: 1.7;
     }
 
-    /* Footer */
     .landing-footer {
         padding: 40px 0 20px;
     }
@@ -1612,5 +1604,79 @@ html {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+    }
+}
+
+/* =========================================
+   REMO BRAND LOGO
+========================================= */
+
+.remo-landing .remo-brand-image {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 220px;
+    max-height: 44px;
+    object-fit: contain;
+    object-position: left center;
+    flex: 0 1 auto;
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Navbar brand */
+
+.remo-landing .landing-navbar .landing-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.remo-landing .landing-navbar .landing-brand .remo-brand-image {
+    max-height: 44px;
+    max-width: 220px;
+}
+
+/* Footer brand */
+
+.remo-landing .landing-footer .landing-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+}
+
+.remo-landing .landing-footer .remo-brand-image {
+    max-height: 38px;
+    max-width: 200px;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+/* Mobile logo sizing */
+
+@media (max-width: 600px) {
+    .remo-landing .landing-navbar .landing-brand .remo-brand-image {
+        max-height: 36px;
+        max-width: 170px;
+    }
+
+    .remo-landing .landing-footer .remo-brand-image {
+        max-height: 34px;
+        max-width: 175px;
+    }
+}
+
+@media (max-width: 380px) {
+    .remo-landing .landing-navbar .landing-brand .remo-brand-image {
+        max-height: 32px;
+        max-width: 145px;
+    }
+
+    .remo-landing .landing-footer .remo-brand-image {
+        max-height: 30px;
+        max-width: 155px;
     }
 }
